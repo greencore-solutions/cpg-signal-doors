@@ -1,0 +1,3 @@
+# cpg-signal-doors — cpg-000 · cpg-200 · cpg-300 · cpg-403 · cpg-404 · cpg-451 · cpg-500 × .ai/.com/.org/.io
+
+The seven CPG- signal doors (28 zones), one host-routed app. Machine-doc register per NG-0 law; the live acm- signal doors are the reference form. `.ai`/`.org` (+www) serve the human page with one added resolution line ("cpg-200 resolves to acm-200 — same number, same meaning; CPG application profile of ACM-68000 (cpg-68000.ai)"); `.com` serves the commercial JSON record; `.io` serves the signal-beacon JSON (both with an HTML twin on browser Accept so the discovery kit scores). Meanings locked to ACM-68000; `x-gsc-signal` emits the ACM- form. The Nineteen on every response. No forms, no prices, no placeholders. GreenCore Solutions Corp.

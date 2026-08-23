@@ -1,0 +1,11 @@
+{
+  "name": "cpg-signal-doors",
+  "version": "1.0.0",
+  "description": "The seven CPG- signal doors x four TLDs (28 zones) — CPG application profile of ACM-68000. GreenCore Solutions Corp.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.12.0", "express": "^4.21.0", "zod": "^3.24.0" },
+  "license": "UNLICENSED"
+}
