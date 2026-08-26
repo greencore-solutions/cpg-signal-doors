@@ -6,7 +6,7 @@
 
 ## The story before the schema
 
-**The buyers went agentic**, and an agentic buyer's costliest failure mode is ambiguity: a product page that implies, a listing that hedges, an endpoint that answers with prose. The signal vocabulary removes it. ALLOW is a signal. DENY is a signal. Not-found, jurisdiction-restricted, system-error — signals. When [GSC Marketplace](https://gsc-marketplace.ai/) presents a brand to a sourcing agent, when [sm-amp-cpg.org](https://sm-amp-cpg.org/) resolves where that agent can transact, when the [MCP host](https://mcp.gsc-marketplace.ai/mcp) executes a read — the state that comes back is one of these, and every GSC response carries it in the `x-gsc-signal` header. These doors are where each signal lives at its own address, stated and citable.
+**The buyers went agentic**, and an agentic buyer's costliest failure mode is ambiguity: a product page that implies, a listing that hedges, an endpoint that answers with prose. The signal vocabulary removes it. ALLOW is a signal. DENY is a signal. Not-found, jurisdiction-restricted, system-error — signals. When [GSC Marketplace](https://gsc-marketplace.ai/) presents a brand to a sourcing agent, when [sm-amp-cpg.org](https://sm-amp-cpg.org/) resolves where that agent can transact, when the [MCP host](https://mcp.gsc-marketplace.ai/mcp) executes a read — the state that comes back is one of these, and every GSC response carries it in the `x-gsc-signal` header. These doors are where each signal lives at its own address, stated and citable. Operated by GreenCore Solutions Corp.
 
 ## Who this is for
 
